@@ -1,0 +1,76 @@
+{
+  "name": "vela-multi-theme-extension",
+  "displayName": "Vela Themes & Material Icons",
+  "description": "Eight original VS Code color themes and a handcrafted Material-inspired file icon theme.",
+  "version": "1.0.0",
+  "publisher": "jameskinuthia",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "color-theme",
+    "icon-theme",
+    "material-icons",
+    "space-grotesk"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/James-Kinuthia/vela-multi-theme-extension"
+  },
+  "contributes": {
+    "themes": [
+      {
+        "label": "Vela Market Afterdark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vela-market-afterdark-color-theme.json"
+      },
+      {
+        "label": "Vela Verdant Depths",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vela-verdant-depths-color-theme.json"
+      },
+      {
+        "label": "Vela Arctic Harbor",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vela-arctic-harbor-color-theme.json"
+      },
+      {
+        "label": "Vela Kettle Black",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vela-kettle-black-color-theme.json"
+      },
+      {
+        "label": "Vela Moon Spectrum",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vela-moon-spectrum-color-theme.json"
+      },
+      {
+        "label": "Vela Velvet Signal",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vela-velvet-signal-color-theme.json"
+      },
+      {
+        "label": "Vela Plum Static",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vela-plum-static-color-theme.json"
+      },
+      {
+        "label": "Vela Goodnotes Graphite",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vela-goodnotes-graphite-color-theme.json"
+      }
+    ],
+    "iconThemes": [
+      {
+        "id": "vela-material-icons",
+        "label": "Vela Material Icons",
+        "path": "./icons/vela-material-icon-theme.json"
+      }
+    ]
+  }
+}
