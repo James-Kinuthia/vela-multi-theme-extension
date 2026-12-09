@@ -1,7 +1,7 @@
 {
   "name": "vela-multi-theme-extension",
   "displayName": "Vela Themes & Material Icons",
-  "description": "Eight original VS Code color themes and a handcrafted Material-inspired file icon theme.",
+  "description": "Twenty-three original VS Code color themes and a handcrafted Material-inspired file icon theme.",
   "version": "1.0.0",
   "publisher": "JamesKinuthia",
   "license": "MIT",
@@ -63,6 +63,81 @@
         "label": "Vela Goodnotes Graphite",
         "uiTheme": "vs-dark",
         "path": "./themes/vela-goodnotes-graphite-color-theme.json"
+      },
+      {
+        "label": "Vela Dark Romance",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vela-dark-romance-color-theme.json"
+      },
+      {
+        "label": "Vela Black Is Back",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vela-black-is-back-color-theme.json"
+      },
+      {
+        "label": "Vela Blue Gradient",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vela-blue-gradient-color-theme.json"
+      },
+      {
+        "label": "Vela Chaos Black",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vela-chaos-black-color-theme.json"
+      },
+      {
+        "label": "Vela Red Tide",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vela-red-tide-color-theme.json"
+      },
+      {
+        "label": "Vela Gilded Shadow",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vela-gilded-shadow-color-theme.json"
+      },
+      {
+        "label": "Vela Dark Slate",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vela-dark-slate-color-theme.json"
+      },
+      {
+        "label": "Vela Olive Darkness",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vela-olive-darkness-color-theme.json"
+      },
+      {
+        "label": "Vela Velvet Purple",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vela-velvet-purple-color-theme.json"
+      },
+      {
+        "label": "Vela Ember Dusk",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vela-ember-dusk-color-theme.json"
+      },
+      {
+        "label": "Vela Graphite Tobacco",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vela-graphite-tobacco-color-theme.json"
+      },
+      {
+        "label": "Vela Noir Luxe",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vela-noir-luxe-color-theme.json"
+      },
+      {
+        "label": "Vela Royal Violet",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vela-royal-violet-color-theme.json"
+      },
+      {
+        "label": "Vela Subtle Mood",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vela-subtle-mood-color-theme.json"
+      },
+      {
+        "label": "Vela Purple Glow",
+        "uiTheme": "vs-dark",
+        "path": "./themes/vela-purple-glow-color-theme.json"
       }
     ],
     "iconThemes": [

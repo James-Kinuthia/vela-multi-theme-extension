@@ -1,6 +1,6 @@
 # Vela Themes & Material Icons
 
-An original VS Code theme collection shaped by the supplied palettes: electric market violet, deep botanical green, arctic blue, velvet plum, and expressive monochrome. It includes a custom Material-inspired file and folder icon set. All included artwork is authored for Vela; it does not bundle assets from Material Theme Icons.
+An original VS Code theme collection shaped by the supplied palettes, from electric violet and botanical green to arctic blue, ember, and monochrome. It includes a custom Material-inspired file and folder icon set. All included artwork is authored for Vela; it does not bundle assets from Material Theme Icons.
 
 ## Color themes
 
@@ -14,6 +14,21 @@ An original VS Code theme collection shaped by the supplied palettes: electric m
 | Vela Velvet Signal | Black plum, bruised violet, and lilac |
 | Vela Plum Static | Nocturnal burgundy and luminous violet |
 | Vela Goodnotes Graphite | Neutral charcoal and paper-grey syntax |
+| Vela Dark Romance | Charcoal, ash, and dark burgundy |
+| Vela Black Is Back | Deep black with layered, cool blue-grey |
+| Vela Blue Gradient | Midnight blue-green with muted slate and blush |
+| Vela Chaos Black | Near-black forest green with cactus and oat accents |
+| Vela Red Tide | Inky black, deep red, and glacial blue |
+| Vela Gilded Shadow | Night slate, warm browns, and soft peach |
+| Vela Dark Slate | A nine-step slate scale from near-black to pale grey |
+| Vela Olive Darkness | Forest shadow, olive, and warm stone |
+| Vela Velvet Purple | Raven black, velvet purple, and pearl mist |
+| Vela Ember Dusk | Deep aubergine, ember, and pale warm rose |
+| Vela Graphite Tobacco | Graphite, midnight blue, olive, and tobacco |
+| Vela Noir Luxe | Void black with moss, copper, and limestone |
+| Vela Royal Violet | Near-black with vivid royal violet |
+| Vela Subtle Mood | Night plum, muted violet, and baby's breath |
+| Vela Purple Glow | Neon purple, wine, pink, and midnight |
 
 ## Install and choose a theme
 
