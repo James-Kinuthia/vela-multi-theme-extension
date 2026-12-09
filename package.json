@@ -3,7 +3,7 @@
   "displayName": "Vela Themes & Material Icons",
   "description": "Eight original VS Code color themes and a handcrafted Material-inspired file icon theme.",
   "version": "1.0.0",
-  "publisher": "jameskinuthia",
+  "publisher": "JamesKinuthia",
   "license": "MIT",
   "engines": {
     "vscode": "^1.85.0"

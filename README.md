@@ -23,22 +23,23 @@ An original VS Code theme collection shaped by the supplied palettes: electric m
 
 For packaging and Marketplace publishing, install the VS Code Extension Manager (`@vscode/vsce`) and run `vsce package`.
 
-## Typography
+## Recommended fonts
 
-Vela's suggested three-font pairing is:
+Vela themes are designed to pair well with these two monospace fonts:
 
-- **Space Grotesk** for headings and UI accents.
-- **IBM Plex Mono** for editor text and code.
-- **DM Sans** for readable interface and documentation text.
+- **Cascadia Code** has clean letterforms and programming ligatures.
+- **IBM Plex Mono** is a crisp, slightly warmer alternative.
 
-Fonts are system-installed choices, not bundled assets. Install them separately, then set the editor font in VS Code Settings (JSON), for example:
+Fonts are not bundled, so install them separately and then set your editor font in Settings (JSON):
 
 ```json
 {
-  "editor.fontFamily": "'IBM Plex Mono', 'Cascadia Code', monospace",
+  "editor.fontFamily": "'Cascadia Code', 'IBM Plex Mono', Consolas, monospace",
   "editor.fontLigatures": true
 }
 ```
+
+VS Code color themes can't set font families, so Vela leaves this preference untouched.
 
 VS Code color themes cannot set editor font families, so Vela leaves that user preference untouched.
 
