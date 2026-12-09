@@ -2,7 +2,7 @@
   "name": "vela-multi-theme-extension",
   "displayName": "Vela Themes & Material Icons",
   "description": "Twenty-three original VS Code color themes and a handcrafted Material-inspired file icon theme.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "publisher": "JamesKinuthia",
   "license": "MIT",
   "engines": {
@@ -11,12 +11,14 @@
   "categories": [
     "Themes"
   ],
+  "icon": "icon.png",
   "keywords": [
     "theme",
     "color-theme",
     "icon-theme",
     "material-icons",
-    "space-grotesk"
+    "cascadia-code",
+    "IBM-Mono"
   ],
   "repository": {
     "type": "git",
